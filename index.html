@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cardápio Virtual — Isa Sushi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <header class="site-header">
+        <img src="./images/logo-placeholder.png" alt="Isa Sushi" class="logo" />
+        <div>
+          <h1>Isa Sushi — Cardápio Virtual</h1>
+          <p class="subtitle">Escolha os itens, forma de pagamento e envie pelo WhatsApp</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <main>
+          <h2 class="section-title">🍣 Especiais</h2>
+          <section class="menu" id="menu-especiais"></section>
+
+          <h2 class="section-title">🥢 Combos</h2>
+          <section class="menu" id="menu-combos"></section>
+
+          <h2 class="section-title">🧂 Adicionais</h2>
+          <section class="menu" id="menu-adicionais"></section>
+        </main>
+
+        <aside>
+          <div class="cart">
+            <h2>Carrinho</h2>
+            <div class="cart-list" id="cartList">
+              <div class="empty">Nenhum item selecionado</div>
+            </div>
+            <div class="total" id="total">Total: R$ 0,00</div>
+
+            <div class="pay">
+              <div class="title">Forma de pagamento</div>
+              <label><input type="radio" name="pay" value="Dinheiro" checked /> Dinheiro</label>
+              <label><input type="radio" name="pay" value="Cartão" /> Cartão</label>
+              <label><input type="radio" name="pay" value="PIX" /> PIX</label>
+              <label><input type="radio" name="pay" value="Transferência" /> Transferência</label>
+
+              <div class="phone">
+                Telefone (WhatsApp):
+                <input id="phoneInput" type="text" value="+5522998184401" />
+              </div>
+
+              <button class="btn-wa" id="sendWA">Enviar pedido por WhatsApp</button>
+              <button class="btn-wa secondary" id="copyOrder">Copiar pedido (texto)</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        Substitua as imagens em <code>/images/</code> pelos PNGs reais (fundo transparente).
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
